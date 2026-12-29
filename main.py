@@ -1,3 +1,3 @@
-message = "Hello, World!"
+message = input("Enter your message: ")
 
 print(message)
